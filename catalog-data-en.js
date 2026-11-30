@@ -167,10 +167,10 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-4-3",
-    "src": "images/katalog-aktualizacja/kubek-granat.webp",
+    "src": "images/katalog-aktualizacja/kubek-zielony-wzor.webp",
     "title": "Branded mugs",
     "category": "Welcome kits",
-    "description": "Customization example: branded mugs featuring the GARNAT symbol."
+    "description": "A forest-green mug with a repeating pattern of small GARNAT symbols."
   },
   {
     "id": "produkt-4-4",

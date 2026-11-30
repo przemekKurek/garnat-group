@@ -167,10 +167,10 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-4-3",
-    "src": "images/katalog-aktualizacja/kubek-granat.webp",
+    "src": "images/katalog-aktualizacja/kubek-zielony-wzor.webp",
     "title": "Kubki z logo",
     "category": "Welcome kits",
-    "description": "Przykładowa personalizacja: kubki z logo z logo GARNAT GROUP."
+    "description": "Zielony kubek z powtarzającym się wzorem małych znaczków GARNAT."
   },
   {
     "id": "produkt-4-4",
