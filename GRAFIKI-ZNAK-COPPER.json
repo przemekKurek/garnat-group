@@ -1,0 +1,684 @@
+{
+  "method": "Built-in imagegen editing of existing product images.",
+  "source": "GARNAT_logo_dusty_pink_copper (1).pdf",
+  "assets": [
+    {
+      "src": "images/produkt-tshirt.webp",
+      "size": "medium",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photograph to edit. Image 2 is the NEW official logo symbol, extracted directly from the user's PDF. Completely erase the old symbol, all GARNAT GROUP words and underlines from the T-shirt, reconstructing clean matching navy textile. Add ONLY the exact geometric copper/dusty-pink metallic symbol from image 2 on the left chest. The new symbol's geometry and orientation must match image 2: do not mirror, rotate or redesign it. No letters, no words, no G, no old logo anywhere. Medium marking: symbol width approximately 9% of the shirt body width, on left chest in same general placement as original. Realistic copper embroidery with subtle thread texture. Preserve the exact shirt shape, navy fabric, shadows, warm beige background, framing and lighting. Change branding only. Single shirt, not a comparison sheet.",
+      "file": "images/znak-copper/produkt-tshirt-srednie.webp"
+    },
+    {
+      "src": "images/katalog-04.webp",
+      "size": "medium",
+      "title": "Kubki z logo",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Kubki z logo. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-04-srednie.webp"
+    },
+    {
+      "src": "images/katalog-01.webp",
+      "size": "medium",
+      "title": "Notesy powitalne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Notesy powitalne. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-01-srednie.webp"
+    },
+    {
+      "src": "images/katalog-16.webp",
+      "size": "medium",
+      "title": "Pendrive’y USB",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Pendrive’y USB. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-16-srednie.webp"
+    },
+    {
+      "src": "images/katalog-11.webp",
+      "size": "medium",
+      "title": "Parasole z logo",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Parasole z logo. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-11-srednie.webp"
+    },
+    {
+      "src": "images/katalog-10.webp",
+      "size": "medium",
+      "title": "Zestawy prezentowe",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Zestawy prezentowe. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-10-srednie.webp"
+    },
+    {
+      "src": "images/produkt-mundurki-szkolne.webp",
+      "size": "medium",
+      "title": "Mundurki szkolne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Mundurki szkolne. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-mundurki-szkolne-srednie.webp"
+    },
+    {
+      "src": "images/produkt-dlugopisy-olowki.webp",
+      "size": "medium",
+      "title": "Długopisy i ołówki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Długopisy i ołówki. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-dlugopisy-olowki-srednie.webp"
+    },
+    {
+      "src": "images/produkt-piornik.webp",
+      "size": "medium",
+      "title": "Piórniki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Piórniki. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-piornik-srednie.webp"
+    },
+    {
+      "src": "images/produkt-plecak-worek.webp",
+      "size": "medium",
+      "title": "Plecaki i worki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Plecaki i worki. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-plecak-worek-srednie.webp"
+    },
+    {
+      "src": "images/produkt-bidon.webp",
+      "size": "medium",
+      "title": "Bidony",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Bidony. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-bidon-srednie.webp"
+    },
+    {
+      "src": "images/produkt-polo.webp",
+      "size": "medium",
+      "title": "Koszulki polo",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Koszulki polo. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-polo-srednie.webp"
+    },
+    {
+      "src": "images/katalog-13.webp",
+      "size": "medium",
+      "title": "Bluzy z haftem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Bluzy z haftem. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-13-srednie.webp"
+    },
+    {
+      "src": "images/katalog-08.webp",
+      "size": "medium",
+      "title": "Kurtki i kamizelki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Kurtki i kamizelki. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-08-srednie.webp"
+    },
+    {
+      "src": "images/katalog-09.webp",
+      "size": "medium",
+      "title": "Koszule biznesowe",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Koszule biznesowe. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-09-srednie.webp"
+    },
+    {
+      "src": "images/produkt-butelka-termiczna.webp",
+      "size": "medium",
+      "title": "Butelki termiczne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Butelki termiczne. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-butelka-termiczna-srednie.webp"
+    },
+    {
+      "src": "images/katalog-15.webp",
+      "size": "medium",
+      "title": "Torby konferencyjne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Torby konferencyjne. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-15-srednie.webp"
+    },
+    {
+      "src": "images/produkt-pudelko-powitalne.webp",
+      "size": "medium",
+      "title": "Pudełka powitalne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Pudełka powitalne. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-pudelko-powitalne-srednie.webp"
+    },
+    {
+      "src": "images/produkt-wizytowki.webp",
+      "size": "medium",
+      "title": "Wizytówki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Wizytówki. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-wizytowki-srednie.webp"
+    },
+    {
+      "src": "images/produkt-katalogi-foldery.webp",
+      "size": "medium",
+      "title": "Katalogi i foldery",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Katalogi i foldery. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-katalogi-foldery-srednie.webp"
+    },
+    {
+      "src": "images/produkt-ulotki.webp",
+      "size": "medium",
+      "title": "Ulotki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Ulotki. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-ulotki-srednie.webp"
+    },
+    {
+      "src": "images/produkt-pudelka-firmowe.webp",
+      "size": "medium",
+      "title": "Pudełka firmowe",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Pudełka firmowe. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-pudelka-firmowe-srednie.webp"
+    },
+    {
+      "src": "images/produkt-torba-papierowa.webp",
+      "size": "medium",
+      "title": "Torby papierowe",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Torby papierowe. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-torba-papierowa-srednie.webp"
+    },
+    {
+      "src": "images/katalog-03.webp",
+      "size": "medium",
+      "title": "Kaski ochronne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Kaski ochronne. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-03-srednie.webp"
+    },
+    {
+      "src": "images/katalog-07.webp",
+      "size": "medium",
+      "title": "Kamizelki ostrzegawcze",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Kamizelki ostrzegawcze. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-07-srednie.webp"
+    },
+    {
+      "src": "images/produkt-odziez-robocza.webp",
+      "size": "medium",
+      "title": "Odzież robocza",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Odzież robocza. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-odziez-robocza-srednie.webp"
+    },
+    {
+      "src": "images/katalog-05.webp",
+      "size": "medium",
+      "title": "Bandany robocze",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Bandany robocze. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-05-srednie.webp"
+    },
+    {
+      "src": "images/produkt-rekawice.webp",
+      "size": "medium",
+      "title": "Rękawice ochronne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Rękawice ochronne. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-rekawice-srednie.webp"
+    },
+    {
+      "src": "images/produkt-smycz.webp",
+      "size": "medium",
+      "title": "Smycze z logo",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Smycze z logo. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-smycz-srednie.webp"
+    },
+    {
+      "src": "images/produkt-identyfikator.webp",
+      "size": "medium",
+      "title": "Identyfikatory",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Identyfikatory. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-identyfikator-srednie.webp"
+    },
+    {
+      "src": "images/produkt-opaski-eventowe.webp",
+      "size": "medium",
+      "title": "Opaski eventowe",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Opaski eventowe. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-opaski-eventowe-srednie.webp"
+    },
+    {
+      "src": "images/produkt-rollup.webp",
+      "size": "medium",
+      "title": "Roll-upy",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Roll-upy. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-rollup-srednie.webp"
+    },
+    {
+      "src": "images/katalog-14.webp",
+      "size": "medium",
+      "title": "Ręczniki z haftem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Ręczniki z haftem. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-14-srednie.webp"
+    },
+    {
+      "src": "images/produkt-apaszka.webp",
+      "size": "medium",
+      "title": "Apaszki z nadrukiem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Apaszki z nadrukiem. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-apaszka-srednie.webp"
+    },
+    {
+      "src": "images/produkt-opakowanie-na-wymiar.webp",
+      "size": "medium",
+      "title": "Opakowania na wymiar",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Opakowania na wymiar. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-opakowanie-na-wymiar-srednie.webp"
+    },
+    {
+      "src": "images/produkt-akcesoria-projekt.webp",
+      "size": "medium",
+      "title": "Akcesoria według projektu",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Akcesoria według projektu. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/produkt-akcesoria-projekt-srednie.webp"
+    },
+    {
+      "src": "images/katalog-17.webp",
+      "size": "medium",
+      "title": "Zestawy na zamówienie",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Zestawy na zamówienie. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-17-srednie.webp"
+    },
+    {
+      "src": "images/katalog-02.webp",
+      "size": "medium",
+      "title": "Krawat firmowy",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Krawat firmowy. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-02-srednie.webp"
+    },
+    {
+      "src": "images/katalog-06.webp",
+      "size": "medium",
+      "title": "Komplet medyczny",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Komplet medyczny. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-06-srednie.webp"
+    },
+    {
+      "src": "images/katalog-12.webp",
+      "size": "medium",
+      "title": "Czapka z daszkiem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Czapka z daszkiem. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-12-srednie.webp"
+    },
+    {
+      "src": "images/katalog-18.webp",
+      "size": "medium",
+      "title": "Odzież dla marki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Odzież dla marki. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-18-srednie.webp"
+    },
+    {
+      "src": "images/katalog-19.webp",
+      "size": "medium",
+      "title": "Detal robi różnicę",
+      "prompt": "Use case: precise-object-edit. Image 1 is the EXISTING product photo of Detal robi różnicę. Image 2 is the NEW exact official copper/dusty-pink symbol extracted from the user's PDF. Replace ALL old branding on EVERY pictured object: erase every old angular logo, GARNAT GROUP wordmark, decorative G monogram, old branded label and underline, reconstruct matching material. Then apply ONLY the exact standalone geometric symbol from image 2 wherever the old branding was. Absolutely no logo text, letters, old emblems or underlines anywhere. Preserve the exact symbol geometry, proportions and orientation from image 2; do not mirror, rotate relative to its intended upright orientation, or redesign it. Match the product surface perspective. Use realistic medium-sized subtle branding (on garments about 9% of garment body width, on small accessories about 18% of usable surface width), copper/dusty-pink print/embroidery/engraving as appropriate. Preserve original product colors, shapes, number of objects, scene, camera, shadows, lighting and beige background. Change branding only. Keep any existing photographic attribution at the bottom. One photo, no comparison panels.",
+      "file": "images/znak-copper/katalog-19-srednie.webp"
+    },
+    {
+      "src": "images/produkt-zegarek.webp",
+      "size": "medium",
+      "title": "Zegarek reklamowy",
+      "prompt": "Use case: product-mockup. Create one photorealistic universal unbranded wristwatch for a corporate merchandise catalog. Round minimal navy dial, brushed silver steel case, plain navy leather strap, full watch visible at a natural three-quarter angle on the same warm light beige background as image 2. Add ONLY the exact copper/dusty-pink geometric symbol from image 1 on the dial below 12 o'clock, width about 18% of dial diameter. Image 1 is exact official symbol reference, image 2 is style only. No brand words, no GARNAT GROUP text, no old logo, no invented letters; simple hour markers and hands allowed. Reproduce the symbol geometry and orientation exactly, no mirroring or redesign. Single watch, natural product photography.",
+      "file": "images/znak-copper/produkt-zegarek-srednie.webp"
+    },
+    {
+      "src": "images/katalog-16.webp",
+      "size": "small",
+      "title": "Pendrive’y USB",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Pendrive’y USB. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-16-male.webp"
+    },
+    {
+      "src": "images/katalog-16.webp",
+      "size": "large",
+      "title": "Pendrive’y USB",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Pendrive’y USB. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-16-duze.webp"
+    },
+    {
+      "src": "images/produkt-mundurki-szkolne.webp",
+      "size": "small",
+      "title": "Mundurki szkolne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Mundurki szkolne. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-mundurki-szkolne-male.webp"
+    },
+    {
+      "src": "images/produkt-mundurki-szkolne.webp",
+      "size": "large",
+      "title": "Mundurki szkolne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Mundurki szkolne. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-mundurki-szkolne-duze.webp"
+    },
+    {
+      "src": "images/produkt-tshirt.webp",
+      "size": "small",
+      "title": "T-shirty i koszulki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of T-shirty i koszulki. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-tshirt-male.webp"
+    },
+    {
+      "src": "images/produkt-tshirt.webp",
+      "size": "large",
+      "title": "T-shirty i koszulki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of T-shirty i koszulki. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-tshirt-duze.webp"
+    },
+    {
+      "src": "images/produkt-polo.webp",
+      "size": "small",
+      "title": "Koszulki polo",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Koszulki polo. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-polo-male.webp"
+    },
+    {
+      "src": "images/produkt-polo.webp",
+      "size": "large",
+      "title": "Koszulki polo",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Koszulki polo. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-polo-duze.webp"
+    },
+    {
+      "src": "images/katalog-13.webp",
+      "size": "small",
+      "title": "Bluzy z haftem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Bluzy z haftem. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-13-male.webp"
+    },
+    {
+      "src": "images/katalog-13.webp",
+      "size": "large",
+      "title": "Bluzy z haftem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Bluzy z haftem. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-13-duze.webp"
+    },
+    {
+      "src": "images/katalog-08.webp",
+      "size": "small",
+      "title": "Kurtki i kamizelki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Kurtki i kamizelki. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-08-male.webp"
+    },
+    {
+      "src": "images/katalog-08.webp",
+      "size": "large",
+      "title": "Kurtki i kamizelki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Kurtki i kamizelki. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-08-duze.webp"
+    },
+    {
+      "src": "images/katalog-09.webp",
+      "size": "small",
+      "title": "Koszule biznesowe",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Koszule biznesowe. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-09-male.webp"
+    },
+    {
+      "src": "images/katalog-09.webp",
+      "size": "large",
+      "title": "Koszule biznesowe",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Koszule biznesowe. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-09-duze.webp"
+    },
+    {
+      "src": "images/katalog-07.webp",
+      "size": "small",
+      "title": "Kamizelki ostrzegawcze",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Kamizelki ostrzegawcze. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-07-male.webp"
+    },
+    {
+      "src": "images/katalog-07.webp",
+      "size": "large",
+      "title": "Kamizelki ostrzegawcze",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Kamizelki ostrzegawcze. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-07-duze.webp"
+    },
+    {
+      "src": "images/produkt-odziez-robocza.webp",
+      "size": "small",
+      "title": "Odzież robocza",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Odzież robocza. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-odziez-robocza-male.webp"
+    },
+    {
+      "src": "images/produkt-odziez-robocza.webp",
+      "size": "large",
+      "title": "Odzież robocza",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Odzież robocza. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-odziez-robocza-duze.webp"
+    },
+    {
+      "src": "images/katalog-05.webp",
+      "size": "small",
+      "title": "Bandany robocze",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Bandany robocze. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-05-male.webp"
+    },
+    {
+      "src": "images/katalog-05.webp",
+      "size": "large",
+      "title": "Bandany robocze",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Bandany robocze. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-05-duze.webp"
+    },
+    {
+      "src": "images/produkt-rekawice.webp",
+      "size": "small",
+      "title": "Rękawice ochronne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Rękawice ochronne. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-rekawice-male.webp"
+    },
+    {
+      "src": "images/produkt-rekawice.webp",
+      "size": "large",
+      "title": "Rękawice ochronne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Rękawice ochronne. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-rekawice-duze.webp"
+    },
+    {
+      "src": "images/katalog-14.webp",
+      "size": "small",
+      "title": "Ręczniki z haftem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Ręczniki z haftem. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-14-male.webp"
+    },
+    {
+      "src": "images/katalog-14.webp",
+      "size": "large",
+      "title": "Ręczniki z haftem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Ręczniki z haftem. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-14-duze.webp"
+    },
+    {
+      "src": "images/produkt-apaszka.webp",
+      "size": "small",
+      "title": "Apaszki z nadrukiem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Apaszki z nadrukiem. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-apaszka-male.webp"
+    },
+    {
+      "src": "images/produkt-apaszka.webp",
+      "size": "large",
+      "title": "Apaszki z nadrukiem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Apaszki z nadrukiem. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-apaszka-duze.webp"
+    },
+    {
+      "src": "images/produkt-akcesoria-projekt.webp",
+      "size": "small",
+      "title": "Akcesoria według projektu",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Akcesoria według projektu. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-akcesoria-projekt-male.webp"
+    },
+    {
+      "src": "images/produkt-akcesoria-projekt.webp",
+      "size": "large",
+      "title": "Akcesoria według projektu",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Akcesoria według projektu. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-akcesoria-projekt-duze.webp"
+    },
+    {
+      "src": "images/katalog-02.webp",
+      "size": "small",
+      "title": "Krawat firmowy",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Krawat firmowy. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-02-male.webp"
+    },
+    {
+      "src": "images/katalog-02.webp",
+      "size": "large",
+      "title": "Krawat firmowy",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Krawat firmowy. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-02-duze.webp"
+    },
+    {
+      "src": "images/katalog-06.webp",
+      "size": "small",
+      "title": "Komplet medyczny",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Komplet medyczny. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-06-male.webp"
+    },
+    {
+      "src": "images/katalog-06.webp",
+      "size": "large",
+      "title": "Komplet medyczny",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Komplet medyczny. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-06-duze.webp"
+    },
+    {
+      "src": "images/katalog-12.webp",
+      "size": "small",
+      "title": "Czapka z daszkiem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Czapka z daszkiem. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-12-male.webp"
+    },
+    {
+      "src": "images/katalog-12.webp",
+      "size": "large",
+      "title": "Czapka z daszkiem",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Czapka z daszkiem. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-12-duze.webp"
+    },
+    {
+      "src": "images/katalog-18.webp",
+      "size": "small",
+      "title": "Odzież dla marki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Odzież dla marki. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-18-male.webp"
+    },
+    {
+      "src": "images/katalog-18.webp",
+      "size": "large",
+      "title": "Odzież dla marki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Odzież dla marki. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/katalog-18-duze.webp"
+    },
+    {
+      "src": "images/produkt-zegarek.webp",
+      "size": "small",
+      "title": "Zegarek reklamowy",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Zegarek reklamowy. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-zegarek-male.webp"
+    },
+    {
+      "src": "images/produkt-zegarek.webp",
+      "size": "large",
+      "title": "Zegarek reklamowy",
+      "prompt": "Use case: precise-object-edit. Image 1 is the already corrected medium-logo product photo of Zegarek reklamowy. Image 2 is the exact official copper/dusty-pink symbol. Change ONLY the SIZE of each applied symbol on the pictured products: make every symbol 180% of its current width and height, a noticeably LARGE mark, staying within usable surface boundaries. Keep the symbol centered on the SAME placement, same orientation, exact geometry, same color and natural print/embroidery/engraving texture. Reconstruct clean matching product material around the resized symbol; no traces of former logo size. Absolutely NO WORDS, no GARNAT GROUP text, no old logos. Preserve all product shapes, colors, counts, camera, background, lighting, shadows and framing EXACTLY. Single photo, no multiple panels, no extra objects. Image 2 is symbol identity reference only.",
+      "file": "images/znak-copper/produkt-zegarek-duze.webp"
+    },
+    {
+      "src": "images/produkt-dlugopisy-olowki.webp",
+      "size": "small",
+      "title": "Długopisy i ołówki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Długopisy i ołówki. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-dlugopisy-olowki-male.webp"
+    },
+    {
+      "src": "images/produkt-dlugopisy-olowki.webp",
+      "size": "large",
+      "title": "Długopisy i ołówki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Długopisy i ołówki. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 180% of its current width and height, a noticeably LARGE mark that stays within the usable product surface. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-dlugopisy-olowki-duze.webp"
+    },
+    {
+      "src": "images/produkt-piornik.webp",
+      "size": "small",
+      "title": "Piórniki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Piórniki. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-piornik-male.webp"
+    },
+    {
+      "src": "images/produkt-piornik.webp",
+      "size": "large",
+      "title": "Piórniki",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Piórniki. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 180% of its current width and height, a noticeably LARGE mark that stays within the usable product surface. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-piornik-duze.webp"
+    },
+    {
+      "src": "images/produkt-bidon.webp",
+      "size": "small",
+      "title": "Bidony",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Bidony. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-bidon-male.webp"
+    },
+    {
+      "src": "images/produkt-bidon.webp",
+      "size": "large",
+      "title": "Bidony",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Bidony. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 180% of its current width and height, a noticeably LARGE mark that stays within the usable product surface. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-bidon-duze.webp"
+    },
+    {
+      "src": "images/produkt-butelka-termiczna.webp",
+      "size": "small",
+      "title": "Butelki termiczne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Butelki termiczne. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-butelka-termiczna-male.webp"
+    },
+    {
+      "src": "images/produkt-butelka-termiczna.webp",
+      "size": "large",
+      "title": "Butelki termiczne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Butelki termiczne. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 180% of its current width and height, a noticeably LARGE mark that stays within the usable product surface. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-butelka-termiczna-duze.webp"
+    },
+    {
+      "src": "images/katalog-03.webp",
+      "size": "small",
+      "title": "Kaski ochronne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Kaski ochronne. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/katalog-03-male.webp"
+    },
+    {
+      "src": "images/katalog-03.webp",
+      "size": "large",
+      "title": "Kaski ochronne",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Kaski ochronne. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 180% of its current width and height, a noticeably LARGE mark that stays within the usable product surface. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/katalog-03-duze.webp"
+    },
+    {
+      "src": "images/produkt-smycz.webp",
+      "size": "small",
+      "title": "Smycze z logo",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Smycze z logo. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-smycz-male.webp"
+    },
+    {
+      "src": "images/produkt-smycz.webp",
+      "size": "large",
+      "title": "Smycze z logo",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Smycze z logo. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 180% of its current width and height, a noticeably LARGE mark that stays within the usable product surface. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-smycz-duze.webp"
+    },
+    {
+      "src": "images/produkt-identyfikator.webp",
+      "size": "small",
+      "title": "Identyfikatory",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Identyfikatory. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-identyfikator-male.webp"
+    },
+    {
+      "src": "images/produkt-identyfikator.webp",
+      "size": "large",
+      "title": "Identyfikatory",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Identyfikatory. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 180% of its current width and height, a noticeably LARGE mark that stays within the usable product surface. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-identyfikator-duze.webp"
+    },
+    {
+      "src": "images/produkt-opaski-eventowe.webp",
+      "size": "small",
+      "title": "Opaski eventowe",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Opaski eventowe. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 50% of its current width and height, a clearly discreet SMALL mark. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-opaski-eventowe-male.webp"
+    },
+    {
+      "src": "images/produkt-opaski-eventowe.webp",
+      "size": "large",
+      "title": "Opaski eventowe",
+      "prompt": "Use case: precise-object-edit. Image 1 is the corrected medium-logo product photo of Opaski eventowe. Image 2 is the exact official copper/dusty-pink symbol from the PDF. Change ONLY the SIZE of every applied symbol: make every symbol 180% of its current width and height, a noticeably LARGE mark that stays within the usable product surface. Keep each symbol centered on the same placement, same orientation, exact geometry and same copper/dusty-pink material. Reconstruct matching clean material around the resized mark. Absolutely NO WORDS, no GARNAT GROUP text, no old logos or branding. Keep all product shapes, colors, counts, lighting, camera, shadows, background and framing exactly unchanged. One photograph, no comparison panels or added objects.",
+      "file": "images/znak-copper/produkt-opaski-eventowe-duze.webp"
+    }
+  ]
+}
