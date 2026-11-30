@@ -35,3 +35,6 @@ Plik edytor-katalogu.html zawiera tę samą, zaktualizowaną wersję strony.
 GRAFIKI PRODUKTÓW
 Kliknięcie całego boxa oferty otwiera właściwą kategorię katalogu. Boxy zawierają wyłącznie nazwy produktów. Pełne grafiki są dostępne w katalogu i pobierane podczas jego przeglądania.
 Plik GRAFIKI-KATALOGU.json opisuje nowe wizualizacje produktów przygotowane za pomocą imagegen i zapisuje użyte polecenia.
+
+ZNACZEK I ROZMIARY
+Grafiki katalogu korzystają z samego miedziano-różowego znaczka z pliku PDF. Dla odzieży i drobnych akcesoriów dostępne są osobne grafiki: mały, średni i duży znaczek. Rozmiar wybiera się w katalogu; warianty są pobierane dopiero po ich wybraniu. Bez JavaScriptu dodatkowe rozmiary są w rozwijanej sekcji produktu.
