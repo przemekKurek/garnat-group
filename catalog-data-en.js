@@ -1,7 +1,7 @@
 window.GARNAT_KATALOG = [
   {
     "id": "produkt-1-1",
-    "src": "images/znak-copper/katalog-04-srednie.webp",
+    "src": "images/katalog-aktualizacja/kubek-granat.webp",
     "title": "Promotional mugs",
     "category": "Gifts & promotional items",
     "description": "Customization example: promotional mugs featuring the GARNAT symbol."
@@ -15,19 +15,14 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-1-3",
-    "src": "images/znak-copper/katalog-16-srednie.webp",
+    "src": "images/znak-copper/katalog-16-male.webp",
     "title": "USB flash drives",
     "category": "Gifts & promotional items",
-    "description": "Customization example: USB flash drives featuring the GARNAT symbol.",
-    "variants": {
-      "medium": "images/znak-copper/katalog-16-srednie.webp",
-      "small": "images/znak-copper/katalog-16-male.webp",
-      "large": "images/znak-copper/katalog-16-duze.webp"
-    }
+    "description": "Customization example: USB flash drives featuring the GARNAT symbol."
   },
   {
     "id": "produkt-1-4",
-    "src": "images/znak-copper/katalog-11-srednie.webp",
+    "src": "images/katalog-aktualizacja/parasol-realistyczny.webp",
     "title": "Branded umbrellas",
     "category": "Gifts & promotional items",
     "description": "Customization example: branded umbrellas featuring the GARNAT symbol."
@@ -96,36 +91,33 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-3-1",
-    "src": "images/znak-copper/produkt-tshirt-srednie.webp",
+    "src": "images/znak-copper/produkt-tshirt-male.webp",
     "title": "T-shirts and tops",
     "category": "Corporate apparel",
     "description": "Customization example: T-shirts and tops featuring the GARNAT symbol.",
     "variants": {
-      "medium": "images/znak-copper/produkt-tshirt-srednie.webp",
       "small": "images/znak-copper/produkt-tshirt-male.webp",
       "large": "images/znak-copper/produkt-tshirt-duze.webp"
     }
   },
   {
     "id": "produkt-3-2",
-    "src": "images/znak-copper/produkt-polo-srednie.webp",
+    "src": "images/znak-copper/produkt-polo-male.webp",
     "title": "Polo shirts",
     "category": "Corporate apparel",
     "description": "Customization example: polo shirts featuring the GARNAT symbol.",
     "variants": {
-      "medium": "images/znak-copper/produkt-polo-srednie.webp",
       "small": "images/znak-copper/produkt-polo-male.webp",
       "large": "images/znak-copper/produkt-polo-duze.webp"
     }
   },
   {
     "id": "produkt-3-3",
-    "src": "images/znak-copper/katalog-13-srednie.webp",
+    "src": "images/znak-copper/katalog-13-male.webp",
     "title": "Embroidered sweatshirts",
     "category": "Corporate apparel",
     "description": "Customization example: embroidered sweatshirts featuring the GARNAT symbol.",
     "variants": {
-      "medium": "images/znak-copper/katalog-13-srednie.webp",
       "small": "images/znak-copper/katalog-13-male.webp",
       "large": "images/znak-copper/katalog-13-duze.webp"
     }
@@ -175,7 +167,7 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-4-3",
-    "src": "images/znak-copper/katalog-04-srednie.webp",
+    "src": "images/katalog-aktualizacja/kubek-granat.webp",
     "title": "Branded mugs",
     "category": "Welcome kits",
     "description": "Customization example: branded mugs featuring the GARNAT symbol."
@@ -231,14 +223,14 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-6-1",
-    "src": "images/znak-copper/katalog-03-srednie.webp",
+    "src": "images/katalog-aktualizacja/kask-medium.webp",
     "title": "Safety helmets",
     "category": "Workwear & safety",
     "description": "Customization example: safety helmets featuring the GARNAT symbol.",
     "variants": {
-      "medium": "images/znak-copper/katalog-03-srednie.webp",
-      "small": "images/znak-copper/katalog-03-male.webp",
-      "large": "images/znak-copper/katalog-03-duze.webp"
+      "small": "images/katalog-aktualizacja/kask-small.webp",
+      "medium": "images/katalog-aktualizacja/kask-medium.webp",
+      "large": "images/katalog-aktualizacja/kask-large.webp"
     }
   },
   {
@@ -279,14 +271,14 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-6-5",
-    "src": "images/znak-copper/produkt-rekawice-srednie.webp",
+    "src": "images/katalog-aktualizacja/rekawice-medium.webp",
     "title": "Protective gloves",
     "category": "Workwear & safety",
     "description": "Customization example: protective gloves featuring the GARNAT symbol.",
     "variants": {
-      "medium": "images/znak-copper/produkt-rekawice-srednie.webp",
-      "small": "images/znak-copper/produkt-rekawice-male.webp",
-      "large": "images/znak-copper/produkt-rekawice-duze.webp"
+      "small": "images/katalog-aktualizacja/rekawice-small.webp",
+      "medium": "images/katalog-aktualizacja/rekawice-medium.webp",
+      "large": "images/katalog-aktualizacja/rekawice-large.webp"
     }
   },
   {
@@ -383,13 +375,6 @@ window.GARNAT_KATALOG = [
     }
   },
   {
-    "id": "produkt-8-5",
-    "src": "images/znak-copper/katalog-17-srednie.webp",
-    "title": "Made-to-order kits",
-    "category": "Custom projects",
-    "description": "Customization example: made-to-order kits featuring the GARNAT symbol."
-  },
-  {
     "src": "images/znak-copper/katalog-02-srednie.webp",
     "title": "Corporate tie",
     "category": "Corporate apparel",
@@ -436,13 +421,6 @@ window.GARNAT_KATALOG = [
       "small": "images/znak-copper/katalog-18-male.webp",
       "large": "images/znak-copper/katalog-18-duze.webp"
     }
-  },
-  {
-    "src": "images/znak-copper/katalog-19-srednie.webp",
-    "title": "Details make the difference",
-    "category": "Print & Packaging",
-    "description": "Business cards, printed materials and packaging with a unified visual identity.",
-    "id": "inspiracja-katalog-19"
   },
   {
     "id": "produkt-zegarek",

@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-30",
+  "method": "Built-in imagegen: product photographs and compositing edits.",
+  "logo": "images/znak-garnat-copper.png",
+  "sources": {
+    "kask": "User attachment codex-clipboard-676c80a0-c1bb-4ffd-9e33-8519711d0fad.png",
+    "rekawice": "User attachment codex-clipboard-229867ef-bb57-4c2f-b69a-21c9e33fbf68.png"
+  },
+  "assets": [
+    {
+      "key": "kubek-granat",
+      "prompt": "Use case: product-mockup. Create a new photorealistic catalog photograph of one universal ceramic coffee mug, dark midnight navy blue, with a comfortable real rounded handle, three-quarter view, full mug visible, warm light beige studio backdrop and soft natural contact shadow matching premium catalog product photography. Supporting reference image is the EXACT copper dusty-pink GARNAT geometric symbol ONLY. Place that same symbol centered on the mug front, tasteful medium-sized print about 25% of mug body width, high contrast copper on dark navy. Preserve the precise reference symbol geometry, no letters or words, no other logos. Real glazed ceramic reflections, realistic thickness, smooth navy interior, no floating elements, no collage, square image. The logo reference white background must NOT be printed on the mug.",
+      "file": "images/katalog-aktualizacja/kubek-granat.webp"
+    },
+    {
+      "key": "parasol-realistyczny",
+      "prompt": "Use case: product-mockup. A convincing REAL photographic studio product shot of one open dark midnight navy umbrella, whole object inside square frame with generous margins. A real symmetrical round eight-panel dome canopy with eight straight seam lines radiating from a single top ferrule, physically consistent taut woven polyester fabric, gently curved ribs beneath canopy, one straight black shaft connected at the center and one black J handle. Three-quarter side view, umbrella angled slightly to show front canopy and shaft. Warm light beige seamless studio backdrop with soft grounded shadows matching GARNAT catalog. Apply ONLY exact copper-pink geometric symbol from supporting reference to ONE front canopy panel, medium subtle size 15% canopy width, natural printed ink conforming to fabric perspective. No text. No watermark, no fake extra rods or distorted asymmetrical wings, no cropped handle. High-quality actual product photography with visible textile weave and realistic stitching, not 3D rendering.",
+      "file": "images/katalog-aktualizacja/parasol-realistyczny.webp"
+    },
+    {
+      "key": "kask-medium",
+      "prompt": "Use case: compositing. INPUT 1 IS THE EXACT EDIT TARGET PHOTOGRAPH provided by the user. INPUT 2 is supporting logo insert only. Do a conservative photo edit, not a redesign or a new product rendering. Preserve the exact dark graphite-black vented safety helmet in image 1: identical left-facing three-quarter side profile, all silhouette, molded contours, ventilation slots, small front brim facing left, rear harness and chin strap visible below to the right, precise lighting, reflections, surface finish and black color. Replace ONLY white background with uniform warm light beige (#e8e0d5) and subtle soft grounded shadow consistent with existing catalog; fit entire product with comfortable margins in square canvas. Add ONLY the exact copper/dusty-pink GARNAT geometric symbol from image 2, with no words or white rectangle. Place one symbol on the large smooth side shell visible on the right, below ventilation slots, away from seams. Its width should be 15% of overall helmet shell width. medium logo variant. Keep same precise symbol geometry from image 2, natural surface print conforming to perspective and texture. No other markings or text. Product and camera angle MUST remain faithful to image 1, no smoothing away details, no new geometry, no reconstruction.",
+      "file": "images/katalog-aktualizacja/kask-medium.webp"
+    },
+    {
+      "key": "kask-small",
+      "prompt": "Use case: compositing. INPUT 1 IS THE EXACT EDIT TARGET PHOTOGRAPH provided by the user. INPUT 2 is supporting logo insert only. Do a conservative photo edit, not a redesign or a new product rendering. Preserve the exact dark graphite-black vented safety helmet in image 1: identical left-facing three-quarter side profile, all silhouette, molded contours, ventilation slots, small front brim facing left, rear harness and chin strap visible below to the right, precise lighting, reflections, surface finish and black color. Replace ONLY white background with uniform warm light beige (#e8e0d5) and subtle soft grounded shadow consistent with existing catalog; fit entire product with comfortable margins in square canvas. Add ONLY the exact copper/dusty-pink GARNAT geometric symbol from image 2, with no words or white rectangle. Place one symbol on the large smooth side shell visible on the right, below ventilation slots, away from seams. Its width should be 9% of overall helmet shell width. small logo variant. Keep same precise symbol geometry from image 2, natural surface print conforming to perspective and texture. No other markings or text. Product and camera angle MUST remain faithful to image 1, no smoothing away details, no new geometry, no reconstruction.",
+      "file": "images/katalog-aktualizacja/kask-small.webp"
+    },
+    {
+      "key": "kask-large",
+      "prompt": "Use case: compositing. INPUT 1 IS THE EXACT EDIT TARGET PHOTOGRAPH provided by the user. INPUT 2 is supporting logo insert only. Do a conservative photo edit, not a redesign or a new product rendering. Preserve the exact dark graphite-black vented safety helmet in image 1: identical left-facing three-quarter side profile, all silhouette, molded contours, ventilation slots, small front brim facing left, rear harness and chin strap visible below to the right, precise lighting, reflections, surface finish and black color. Replace ONLY white background with uniform warm light beige (#e8e0d5) and subtle soft grounded shadow consistent with existing catalog; fit entire product with comfortable margins in square canvas. Add ONLY the exact copper/dusty-pink GARNAT geometric symbol from image 2, with no words or white rectangle. Place one symbol on the large smooth side shell visible on the right, below ventilation slots, away from seams. Its width should be 23% of overall helmet shell width. large logo variant. Keep same precise symbol geometry from image 2, natural surface print conforming to perspective and texture. No other markings or text. Product and camera angle MUST remain faithful to image 1, no smoothing away details, no new geometry, no reconstruction.",
+      "file": "images/katalog-aktualizacja/kask-large.webp"
+    },
+    {
+      "key": "rekawice-medium",
+      "prompt": "Use case: compositing. INPUT 1 IS THE EXACT EDIT TARGET PHOTOGRAPH provided by the user. INPUT 2 is supporting logo insert only. Do a conservative photo edit, not a redesign or a new product rendering. Preserve the exact photographed pair of black knit work gloves in image 1: identical overlapping positions, exact finger lengths and silhouette, mesh/knit texture, dotted grip on rear glove, blue overlock seam at both cuffs, black color, original product proportions. Replace ONLY white background with uniform warm light beige (#e8e0d5) and subtle soft grounded shadow consistent with existing catalog; fit entire product with comfortable margins in square canvas. Add ONLY the exact copper/dusty-pink GARNAT geometric symbol from image 2, with no words or white rectangle. Place one symbol on the back of the FRONT glove in the center of broad black hand area, below finger bases and above cuff. Its width should be 23% of that front glove's hand width. medium logo variant. Keep same precise symbol geometry from image 2, natural surface print conforming to perspective and texture. No other markings or text. Product and camera angle MUST remain faithful to image 1, no smoothing away details, no new geometry, no reconstruction.",
+      "file": "images/katalog-aktualizacja/rekawice-medium.webp"
+    },
+    {
+      "key": "rekawice-small",
+      "prompt": "Use case: compositing. INPUT 1 IS THE EXACT EDIT TARGET PHOTOGRAPH provided by the user. INPUT 2 is supporting logo insert only. Do a conservative photo edit, not a redesign or a new product rendering. Preserve the exact photographed pair of black knit work gloves in image 1: identical overlapping positions, exact finger lengths and silhouette, mesh/knit texture, dotted grip on rear glove, blue overlock seam at both cuffs, black color, original product proportions. Replace ONLY white background with uniform warm light beige (#e8e0d5) and subtle soft grounded shadow consistent with existing catalog; fit entire product with comfortable margins in square canvas. Add ONLY the exact copper/dusty-pink GARNAT geometric symbol from image 2, with no words or white rectangle. Place one symbol on the back of the FRONT glove in the center of broad black hand area, below finger bases and above cuff. Its width should be 13% of that front glove's hand width. small logo variant. Keep same precise symbol geometry from image 2, natural surface print conforming to perspective and texture. No other markings or text. Product and camera angle MUST remain faithful to image 1, no smoothing away details, no new geometry, no reconstruction.",
+      "file": "images/katalog-aktualizacja/rekawice-small.webp"
+    },
+    {
+      "key": "rekawice-large",
+      "prompt": "Use case: compositing. INPUT 1 IS THE EXACT EDIT TARGET PHOTOGRAPH provided by the user. INPUT 2 is supporting logo insert only. Do a conservative photo edit, not a redesign or a new product rendering. Preserve the exact photographed pair of black knit work gloves in image 1: identical overlapping positions, exact finger lengths and silhouette, mesh/knit texture, dotted grip on rear glove, blue overlock seam at both cuffs, black color, original product proportions. Replace ONLY white background with uniform warm light beige (#e8e0d5) and subtle soft grounded shadow consistent with existing catalog; fit entire product with comfortable margins in square canvas. Add ONLY the exact copper/dusty-pink GARNAT geometric symbol from image 2, with no words or white rectangle. Place one symbol on the back of the FRONT glove in the center of broad black hand area, below finger bases and above cuff. Its width should be 35% of that front glove's hand width. large logo variant. Keep same precise symbol geometry from image 2, natural surface print conforming to perspective and texture. No other markings or text. Product and camera angle MUST remain faithful to image 1, no smoothing away details, no new geometry, no reconstruction.",
+      "file": "images/katalog-aktualizacja/rekawice-large.webp"
+    }
+  ],
+  "existingAssets": {
+    "pendrive": "images/znak-copper/katalog-16-male.webp",
+    "clothing": "Existing small and large images retained; medium removed for T-shirt, polo and hoodie."
+  },
+  "removedEntries": [
+    "produkt-8-5",
+    "inspiracja-katalog-19"
+  ]
+}

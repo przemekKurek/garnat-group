@@ -38,3 +38,6 @@ Plik GRAFIKI-KATALOGU.json opisuje nowe wizualizacje produktów przygotowane za 
 
 ZNACZEK I ROZMIARY
 Grafiki katalogu korzystają z samego miedziano-różowego znaczka z pliku PDF. Dla odzieży i drobnych akcesoriów dostępne są osobne grafiki: mały, średni i duży znaczek. Rozmiar wybiera się w katalogu; warianty są pobierane dopiero po ich wybraniu. Bez JavaScriptu dodatkowe rozmiary są w rozwijanej sekcji produktu.
+
+AKTUALIZACJA KATALOGU 30.11.2026
+Koszulki, polo i bluzy mają dwa osobne warianty: mały i duży znaczek. Pendrive korzysta z małego znaku. Kubek, parasol, kask i rękawice otrzymały nowe grafiki. Usunięto pozycje „Zestawy na zamówienie” i „Detal robi różnicę”. Zmiany obejmują katalog polski, angielski, wersje bez JavaScriptu i paczkę edytora.
