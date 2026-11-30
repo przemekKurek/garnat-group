@@ -90,6 +90,73 @@ window.GARNAT_KATALOG = [
     }
   },
   {
+    "id": "produkt-bluzy-szkolne",
+    "src": "images/katalog-fotografie/hoodie.webp",
+    "title": "School sweatshirts",
+    "category": "School supplies",
+    "description": "A sweatshirt with school or class branding.",
+    "photo": {
+      "credit": "hoodie",
+      "ratio": 0.667143,
+      "x": 70,
+      "y": 51,
+      "width": 10,
+      "angle": 0
+    }
+  },
+  {
+    "id": "produkt-koszulki-szkolne",
+    "src": "images/znak-copper/produkt-tshirt-male.webp",
+    "title": "School T-shirts",
+    "category": "School supplies",
+    "description": "A customizable T-shirt for classes, clubs, and teams.",
+    "variants": {
+      "small": "images/znak-copper/produkt-tshirt-male.webp",
+      "large": "images/znak-copper/produkt-tshirt-duze.webp"
+    }
+  },
+  {
+    "id": "produkt-sport-szkolny",
+    "src": "images/katalog-fotografie/sport.webp",
+    "title": "School sportswear",
+    "category": "School supplies",
+    "description": "Examples of tops and leggings for school sports.",
+    "photo": {
+      "credit": "sport",
+      "ratio": 0.666429,
+      "x": 45,
+      "y": 48,
+      "width": 8,
+      "angle": 0
+    }
+  },
+  {
+    "id": "produkt-odziez-personelu",
+    "src": "images/znak-copper/produkt-polo-male.webp",
+    "title": "Apparel for school and institution staff",
+    "category": "School supplies",
+    "description": "A polo shirt with school or institution branding.",
+    "variants": {
+      "small": "images/znak-copper/produkt-polo-male.webp",
+      "large": "images/znak-copper/produkt-polo-duze.webp"
+    }
+  },
+  {
+    "id": "produkt-stroje-reprezentacyjne",
+    "src": "images/katalog-fotografie/blazer2.webp",
+    "title": "Formal uniforms",
+    "category": "School supplies",
+    "description": "A blazer for formal school occasions.",
+    "photo": {
+      "credit": "blazer2",
+      "ratio": 0.667857,
+      "x": 49.5,
+      "y": 27,
+      "width": 5,
+      "angle": 0
+    }
+  },
+  {
     "id": "produkt-3-1",
     "src": "images/znak-copper/produkt-tshirt-male.webp",
     "title": "T-shirts and tops",
@@ -187,6 +254,73 @@ window.GARNAT_KATALOG = [
     "description": "Customization example: welcome boxes featuring the GARNAT symbol."
   },
   {
+    "id": "produkt-zestaw-powitalny",
+    "src": "images/znak-copper/katalog-10-srednie.webp",
+    "title": "Employee welcome kits",
+    "category": "Welcome kits",
+    "description": "An example new-hire kit with a bottle, notebook, and pen."
+  },
+  {
+    "id": "produkt-prezenty-swiateczne",
+    "src": "images/katalog-fotografie/holiday.webp",
+    "title": "Holiday gifts",
+    "category": "Welcome kits",
+    "description": "A seasonal gift wrapped in kraft paper and ribbon.",
+    "photo": {
+      "credit": "holiday",
+      "ratio": 0.666429,
+      "x": 21,
+      "y": 78,
+      "width": 12,
+      "angle": 12
+    }
+  },
+  {
+    "id": "produkt-upominki-jubileuszowe",
+    "src": "images/katalog-fotografie/gift2.webp",
+    "title": "Anniversary and special-occasion gifts",
+    "category": "Welcome kits",
+    "description": "Gift packaging for anniversaries and other company occasions.",
+    "photo": {
+      "credit": "gift2",
+      "ratio": 0.727143,
+      "x": 81,
+      "y": 57,
+      "width": 10,
+      "angle": 3
+    }
+  },
+  {
+    "id": "produkt-prezenty-dla-partnerow",
+    "src": "images/katalog-fotografie/businessgift.webp",
+    "title": "Gifts for clients and partners",
+    "category": "Welcome kits",
+    "description": "An example gift set with paperboard tubes in a box.",
+    "photo": {
+      "credit": "businessgift",
+      "ratio": 0.666429,
+      "x": 70,
+      "y": 73,
+      "width": 12,
+      "angle": -11
+    }
+  },
+  {
+    "id": "produkt-zestawy-firmowe-logo",
+    "src": "images/katalog-fotografie/kit2.webp",
+    "title": "Personalized corporate gift sets",
+    "category": "Welcome kits",
+    "description": "An example of packing a gift set in a branded box.",
+    "photo": {
+      "credit": "kit2",
+      "ratio": 1.497326,
+      "x": 50,
+      "y": 78,
+      "width": 8,
+      "angle": 10
+    }
+  },
+  {
     "id": "produkt-5-1",
     "src": "images/znak-copper/produkt-wizytowki-srednie.webp",
     "title": "Business cards",
@@ -220,6 +354,88 @@ window.GARNAT_KATALOG = [
     "title": "Paper bags",
     "category": "Print & Packaging",
     "description": "Customization example: paper bags featuring the GARNAT symbol."
+  },
+  {
+    "id": "produkt-papier-firmowy",
+    "src": "images/katalog-fotografie/paper.webp",
+    "title": "Letterheads and envelopes",
+    "category": "Print & Packaging",
+    "description": "Paper and an envelope for business correspondence.",
+    "photo": {
+      "credit": "paper",
+      "ratio": 1.500536,
+      "x": 24,
+      "y": 55,
+      "width": 8,
+      "angle": 0
+    }
+  },
+  {
+    "id": "produkt-plakaty-pos",
+    "src": "images/katalog-fotografie/poster2.webp",
+    "title": "Posters and point-of-sale materials",
+    "category": "Print & Packaging",
+    "description": "An example of a poster with company branding.",
+    "photo": {
+      "credit": "poster2",
+      "ratio": 0.666429,
+      "x": 57,
+      "y": 48,
+      "width": 19,
+      "angle": 0
+    }
+  },
+  {
+    "id": "produkt-naklejki",
+    "src": "images/katalog-fotografie/sticker.webp",
+    "title": "Promotional stickers",
+    "category": "Print & Packaging",
+    "description": "A sticker for sealing or branding a package.",
+    "photo": {
+      "credit": "sticker",
+      "ratio": 0.562857,
+      "x": 31,
+      "y": 55,
+      "width": 7,
+      "angle": -16
+    }
+  },
+  {
+    "id": "produkt-etykiety",
+    "src": "images/katalog-fotografie/tag.webp",
+    "title": "Product labels",
+    "category": "Print & Packaging",
+    "description": "A paper tag for labeling a product or gift.",
+    "photo": {
+      "credit": "tag",
+      "ratio": 0.666429,
+      "x": 62,
+      "y": 71,
+      "width": 6,
+      "angle": 12
+    }
+  },
+  {
+    "id": "produkt-kalendarze-druk",
+    "src": "images/katalog-fotografie/calendar.webp",
+    "title": "Branded calendars and notebooks",
+    "category": "Print & Packaging",
+    "description": "A desk calendar as an example of branded print.",
+    "photo": {
+      "credit": "calendar",
+      "ratio": 0.666429,
+      "x": 49,
+      "y": 86,
+      "width": 11,
+      "angle": 0
+    }
+  },
+  {
+    "id": "produkt-notesy-druk",
+    "src": "images/znak-copper/katalog-01-srednie.webp",
+    "title": "Branded notebooks",
+    "category": "Print & Packaging",
+    "description": "A notebook with a branded cover."
   },
   {
     "id": "produkt-6-1",
@@ -282,6 +498,78 @@ window.GARNAT_KATALOG = [
     }
   },
   {
+    "id": "produkt-kurtki-kamizelki-robocze",
+    "src": "images/znak-copper/produkt-odziez-robocza-srednie.webp",
+    "title": "Work jackets and vests",
+    "category": "Workwear & safety",
+    "description": "An example of a work jacket with chest branding.",
+    "variants": {
+      "medium": "images/znak-copper/produkt-odziez-robocza-srednie.webp",
+      "small": "images/znak-copper/produkt-odziez-robocza-male.webp",
+      "large": "images/znak-copper/produkt-odziez-robocza-duze.webp"
+    }
+  },
+  {
+    "id": "produkt-obuwie-ochronne",
+    "src": "images/katalog-fotografie/boot.webp",
+    "title": "Safety footwear",
+    "category": "Workwear & safety",
+    "description": "A pair of work boots with a branded upper.",
+    "photo": {
+      "credit": "boot",
+      "ratio": 1.218274,
+      "x": 73,
+      "y": 76,
+      "width": 9,
+      "angle": -12
+    }
+  },
+  {
+    "id": "produkt-okulary-ochronne",
+    "src": "images/katalog-fotografie/goggles.webp",
+    "title": "Safety glasses and goggles",
+    "category": "Workwear & safety",
+    "description": "Example goggles with a clear lens and strap.",
+    "photo": {
+      "credit": "goggles",
+      "ratio": 0.503571,
+      "x": 45,
+      "y": 61,
+      "width": 9,
+      "angle": -11
+    }
+  },
+  {
+    "id": "produkt-oslony-ochronne",
+    "src": "images/katalog-fotografie/shield.webp",
+    "title": "Face shields",
+    "category": "Workwear & safety",
+    "description": "A clear face shield with a mark near the edge.",
+    "photo": {
+      "credit": "shield",
+      "ratio": 0.749717,
+      "x": 28,
+      "y": 47,
+      "width": 6,
+      "angle": 8
+    }
+  },
+  {
+    "id": "produkt-ochronniki-sluchu",
+    "src": "images/katalog-fotografie/hearing.webp",
+    "title": "Safety accessories — hearing protection",
+    "category": "Workwear & safety",
+    "description": "Hearing protectors with branding on the shell.",
+    "photo": {
+      "credit": "hearing",
+      "ratio": 1.333333,
+      "x": 46,
+      "y": 68,
+      "width": 8,
+      "angle": 41
+    }
+  },
+  {
     "id": "produkt-7-1",
     "src": "images/znak-copper/katalog-15-srednie.webp",
     "title": "Conference bags",
@@ -332,6 +620,70 @@ window.GARNAT_KATALOG = [
     "description": "Customization example: roll-up banners featuring the GARNAT symbol."
   },
   {
+    "id": "produkt-catering-eventowy",
+    "src": "images/katalog-fotografie/catering.webp",
+    "title": "Catering",
+    "category": "Events",
+    "description": "An example buffet with snacks and salad.",
+    "photo": {
+      "credit": "catering",
+      "ratio": 0.678571,
+      "x": 54,
+      "y": 97,
+      "width": 9,
+      "angle": -8
+    }
+  },
+  {
+    "id": "produkt-odziez-eventowa",
+    "src": "images/katalog-fotografie/eventtee.webp",
+    "title": "Event apparel",
+    "category": "Events",
+    "description": "A printed T-shirt for event staff or attendees.",
+    "photo": {
+      "credit": "eventtee",
+      "ratio": 1.500536,
+      "x": 57,
+      "y": 63,
+      "width": 9,
+      "angle": 0
+    }
+  },
+  {
+    "id": "produkt-prezenty-dla-gosci",
+    "src": "images/katalog-fotografie/guest2.webp",
+    "title": "Gifts and giveaways for guests",
+    "category": "Events",
+    "description": "Gift bags to hand out to event guests.",
+    "photo": {
+      "credit": "guest2",
+      "ratio": 1.500536,
+      "x": 66,
+      "y": 74,
+      "width": 8,
+      "angle": 0
+    }
+  },
+  {
+    "id": "produkt-tekstylia-reklamowe",
+    "src": "images/znak-copper/katalog-14-srednie.webp",
+    "title": "Promotional textiles",
+    "category": "Events",
+    "description": "An embroidered towel as an example of branded textiles.",
+    "variants": {
+      "medium": "images/znak-copper/katalog-14-srednie.webp",
+      "small": "images/znak-copper/katalog-14-male.webp",
+      "large": "images/znak-copper/katalog-14-duze.webp"
+    }
+  },
+  {
+    "id": "produkt-plecaki-eventowe",
+    "src": "images/znak-copper/produkt-plecak-worek-srednie.webp",
+    "title": "Promotional backpacks and drawstring bags",
+    "category": "Events",
+    "description": "Drawstring bags for attendee kits."
+  },
+  {
     "id": "produkt-8-1",
     "src": "images/znak-copper/katalog-14-srednie.webp",
     "title": "Embroidered towels",
@@ -373,6 +725,69 @@ window.GARNAT_KATALOG = [
       "small": "images/znak-copper/produkt-akcesoria-projekt-male.webp",
       "large": "images/znak-copper/produkt-akcesoria-projekt-duze.webp"
     }
+  },
+  {
+    "id": "produkt-tekstylia-projekt",
+    "src": "images/znak-copper/produkt-tshirt-male.webp",
+    "title": "Personalized apparel and textiles",
+    "category": "Custom projects",
+    "description": "A T-shirt with two available mark sizes.",
+    "variants": {
+      "small": "images/znak-copper/produkt-tshirt-male.webp",
+      "large": "images/znak-copper/produkt-tshirt-duze.webp"
+    }
+  },
+  {
+    "id": "produkt-opakowania-projekt",
+    "src": "images/katalog-fotografie/tag2.webp",
+    "title": "Unique product packaging",
+    "category": "Custom projects",
+    "description": "Kraft boxes with branding and a tag.",
+    "photo": {
+      "credit": "tag2",
+      "ratio": 1.500536,
+      "x": 38,
+      "y": 80,
+      "width": 9,
+      "angle": -12
+    }
+  },
+  {
+    "id": "produkt-upominki-dedykowane",
+    "src": "images/katalog-fotografie/businessgift.webp",
+    "title": "Tailored gift sets",
+    "category": "Custom projects",
+    "description": "An example gift set with individually branded packaging.",
+    "photo": {
+      "credit": "businessgift",
+      "ratio": 0.666429,
+      "x": 70,
+      "y": 73,
+      "width": 12,
+      "angle": -11
+    }
+  },
+  {
+    "id": "produkt-zestawy-promocyjne",
+    "src": "images/katalog-fotografie/kit2.webp",
+    "title": "Bespoke promotional kits",
+    "category": "Custom projects",
+    "description": "An example of packing items into a promotional kit.",
+    "photo": {
+      "credit": "kit2",
+      "ratio": 1.497326,
+      "x": 50,
+      "y": 78,
+      "width": 8,
+      "angle": 10
+    }
+  },
+  {
+    "id": "produkt-realizacje-dla-firm",
+    "src": "images/znak-copper/katalog-10-srednie.webp",
+    "title": "End-to-end services for businesses",
+    "category": "Custom projects",
+    "description": "An example project combining merchandise, branding, and packaging."
   },
   {
     "src": "images/znak-copper/katalog-02-srednie.webp",
@@ -423,6 +838,66 @@ window.GARNAT_KATALOG = [
     }
   },
   {
+    "id": "produkt-polar-firmowy",
+    "src": "images/katalog-fotografie/fleece.webp",
+    "title": "Branded fleece jackets",
+    "category": "Corporate apparel",
+    "description": "A zip-up fleece with space for branding on the chest.",
+    "photo": {
+      "credit": "fleece",
+      "ratio": 0.883165,
+      "x": 67,
+      "y": 40,
+      "width": 11,
+      "angle": 0
+    }
+  },
+  {
+    "id": "produkt-softshell-firmowy",
+    "src": "images/katalog-fotografie/fleece2.webp",
+    "title": "Branded softshell jackets",
+    "category": "Corporate apparel",
+    "description": "A jacket with a high collar and discreet branding.",
+    "photo": {
+      "credit": "fleece2",
+      "ratio": 1.500536,
+      "x": 75,
+      "y": 66,
+      "width": 10,
+      "angle": 8
+    }
+  },
+  {
+    "id": "produkt-kurtka-firmowa",
+    "src": "images/katalog-fotografie/casual.webp",
+    "title": "Corporate jackets",
+    "category": "Corporate apparel",
+    "description": "A shirt jacket with space for branding above the pocket.",
+    "photo": {
+      "credit": "casual",
+      "ratio": 1,
+      "x": 69,
+      "y": 70,
+      "width": 8,
+      "angle": 0
+    }
+  },
+  {
+    "id": "produkt-odziez-sportowa-casual",
+    "src": "images/katalog-fotografie/sport.webp",
+    "title": "Sportswear and casualwear",
+    "category": "Corporate apparel",
+    "description": "Examples of clothing for exercise and everyday wear.",
+    "photo": {
+      "credit": "sport",
+      "ratio": 0.666429,
+      "x": 45,
+      "y": 48,
+      "width": 8,
+      "angle": 0
+    }
+  },
+  {
     "id": "produkt-zegarek",
     "src": "images/znak-copper/produkt-zegarek-srednie.webp",
     "title": "Promotional watch",
@@ -432,6 +907,60 @@ window.GARNAT_KATALOG = [
       "medium": "images/znak-copper/produkt-zegarek-srednie.webp",
       "small": "images/znak-copper/produkt-zegarek-male.webp",
       "large": "images/znak-copper/produkt-zegarek-duze.webp"
+    }
+  },
+  {
+    "id": "produkt-kalendarze-gadzet",
+    "src": "images/katalog-fotografie/calendar.webp",
+    "title": "Branded calendars",
+    "category": "Gifts & promotional items",
+    "description": "A spiral desk calendar with space for company branding.",
+    "photo": {
+      "credit": "calendar",
+      "ratio": 0.666429,
+      "x": 49,
+      "y": 86,
+      "width": 11,
+      "angle": 0
+    }
+  },
+  {
+    "id": "produkt-dlugopisy-reklamowe",
+    "src": "images/znak-copper/produkt-dlugopisy-olowki-srednie.webp",
+    "title": "Pens and writing supplies",
+    "category": "Gifts & promotional items",
+    "description": "Pens and pencils for promotional sets.",
+    "variants": {
+      "medium": "images/znak-copper/produkt-dlugopisy-olowki-srednie.webp",
+      "small": "images/znak-copper/produkt-dlugopisy-olowki-male.webp",
+      "large": "images/znak-copper/produkt-dlugopisy-olowki-duze.webp"
+    }
+  },
+  {
+    "id": "produkt-torby-reklamowe",
+    "src": "images/katalog-fotografie/tote.webp",
+    "title": "Promotional bags",
+    "category": "Gifts & promotional items",
+    "description": "A cotton tote with a company print.",
+    "photo": {
+      "credit": "tote",
+      "ratio": 1.500536,
+      "x": 51,
+      "y": 61,
+      "width": 11,
+      "angle": 0
+    }
+  },
+  {
+    "id": "produkt-bidony-reklamowe",
+    "src": "images/znak-copper/produkt-bidon-srednie.webp",
+    "title": "Promotional water bottles",
+    "category": "Gifts & promotional items",
+    "description": "A branded water bottle for gift sets and promotions.",
+    "variants": {
+      "medium": "images/znak-copper/produkt-bidon-srednie.webp",
+      "small": "images/znak-copper/produkt-bidon-male.webp",
+      "large": "images/znak-copper/produkt-bidon-duze.webp"
     }
   }
 ];
