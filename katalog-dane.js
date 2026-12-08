@@ -91,18 +91,10 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-bluzy-szkolne",
-    "src": "images/katalog-fotografie/hoodie.webp",
+    "src": "images/katalog-studio/produkt-bluzy-szkolne.webp",
     "title": "Bluzy szkolne",
     "category": "Szkoła",
-    "description": "Bluza z oznaczeniem szkoły lub klasy.",
-    "photo": {
-      "credit": "hoodie",
-      "ratio": 0.667143,
-      "x": 70,
-      "y": 51,
-      "width": 10,
-      "angle": 0
-    }
+    "description": "Szkolna bluza z kapturem i haftem na piersi."
   },
   {
     "id": "produkt-koszulki-szkolne",
@@ -117,18 +109,10 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-sport-szkolny",
-    "src": "images/katalog-fotografie/sport.webp",
+    "src": "images/katalog-studio/produkt-sport-szkolny.webp",
     "title": "Odzież sportowa",
     "category": "Szkoła",
-    "description": "Przykładowe koszulki i legginsy na zajęcia sportowe.",
-    "photo": {
-      "credit": "sport",
-      "ratio": 0.666429,
-      "x": 45,
-      "y": 48,
-      "width": 8,
-      "angle": 0
-    }
+    "description": "Koszulka i krótkie spodenki na szkolne zajęcia sportowe."
   },
   {
     "id": "produkt-odziez-personelu",
@@ -143,18 +127,10 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-stroje-reprezentacyjne",
-    "src": "images/katalog-fotografie/blazer2.webp",
+    "src": "images/katalog-studio/produkt-stroje-reprezentacyjne.webp",
     "title": "Stroje reprezentacyjne",
     "category": "Szkoła",
-    "description": "Marynarka do stroju reprezentacyjnego szkoły.",
-    "photo": {
-      "credit": "blazer2",
-      "ratio": 0.667857,
-      "x": 49.5,
-      "y": 27,
-      "width": 5,
-      "angle": 0
-    }
+    "description": "Szkolna marynarka z koszulą i krawatem."
   },
   {
     "id": "produkt-3-1",
@@ -215,10 +191,10 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-4-1",
-    "src": "images/znak-copper/katalog-01-srednie.webp",
+    "src": "images/katalog-studio/produkt-4-1.webp",
     "title": "Notesy powitalne",
     "category": "Welcome kits",
-    "description": "Przykładowa personalizacja: notesy powitalne z logo GARNAT GROUP."
+    "description": "Notes powitalny w miękkiej oprawie z papierową opaską."
   },
   {
     "id": "produkt-4-2",
@@ -262,63 +238,31 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-prezenty-swiateczne",
-    "src": "images/katalog-fotografie/holiday.webp",
+    "src": "images/katalog-studio/produkt-prezenty-swiateczne.webp",
     "title": "Prezenty świąteczne",
     "category": "Welcome kits",
-    "description": "Upominek świąteczny w papierze kraft, przewiązany wstążką.",
-    "photo": {
-      "credit": "holiday",
-      "ratio": 0.666429,
-      "x": 21,
-      "y": 78,
-      "width": 12,
-      "angle": 12
-    }
+    "description": "Świeca i herbata w świątecznym pudełku prezentowym."
   },
   {
     "id": "produkt-upominki-jubileuszowe",
-    "src": "images/katalog-fotografie/gift2.webp",
+    "src": "images/katalog-studio/produkt-upominki-jubileuszowe.webp",
     "title": "Upominki jubileuszowe i okolicznościowe",
     "category": "Welcome kits",
-    "description": "Opakowania upominków na jubileusze i inne okazje firmowe.",
-    "photo": {
-      "credit": "gift2",
-      "ratio": 0.727143,
-      "x": 81,
-      "y": 57,
-      "width": 10,
-      "angle": 3
-    }
+    "description": "Szklana statuetka na drewnianej podstawie z pamiątkową tabliczką."
   },
   {
     "id": "produkt-prezenty-dla-partnerow",
-    "src": "images/katalog-fotografie/businessgift.webp",
+    "src": "images/katalog-studio/produkt-prezenty-dla-partnerow.webp",
     "title": "Prezenty dla klientów i partnerów",
     "category": "Welcome kits",
-    "description": "Przykładowy zestaw podarunkowy z tekturowymi tubami w pudełku.",
-    "photo": {
-      "credit": "businessgift",
-      "ratio": 0.666429,
-      "x": 70,
-      "y": 73,
-      "width": 12,
-      "angle": -11
-    }
+    "description": "Skórzane etui na wizytówki z materiałowym woreczkiem."
   },
   {
     "id": "produkt-zestawy-firmowe-logo",
-    "src": "images/katalog-fotografie/kit2.webp",
+    "src": "images/katalog-studio/produkt-zestawy-firmowe-logo.webp",
     "title": "Personalizowane zestawy firmowe z logo",
     "category": "Welcome kits",
-    "description": "Przykład pakowania zestawu do pudełka z firmowym znakiem.",
-    "photo": {
-      "credit": "kit2",
-      "ratio": 1.497326,
-      "x": 50,
-      "y": 78,
-      "width": 8,
-      "angle": 10
-    }
+    "description": "Powerbank, kabel i filcowy organizer w firmowym zestawie."
   },
   {
     "id": "produkt-5-1",
@@ -357,85 +301,45 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-papier-firmowy",
-    "src": "images/katalog-fotografie/paper.webp",
+    "src": "images/katalog-studio/produkt-papier-firmowy.webp",
     "title": "Papier firmowy i koperty",
     "category": "Print & Packaging",
-    "description": "Papier i koperta do firmowej korespondencji.",
-    "photo": {
-      "credit": "paper",
-      "ratio": 1.500536,
-      "x": 24,
-      "y": 55,
-      "width": 8,
-      "angle": 0
-    }
+    "description": "Papier firmowy i dopasowana koperta do korespondencji."
   },
   {
     "id": "produkt-plakaty-pos",
-    "src": "images/katalog-fotografie/poster2.webp",
+    "src": "images/katalog-studio/produkt-plakaty-pos.webp",
     "title": "Plakaty i materiały POS",
     "category": "Print & Packaging",
-    "description": "Przykład plakatu z firmowym znakiem.",
-    "photo": {
-      "credit": "poster2",
-      "ratio": 0.666429,
-      "x": 57,
-      "y": 48,
-      "width": 19,
-      "angle": 0
-    }
+    "description": "Plakat i ekspozytor na ladę ze wspólnym motywem graficznym."
   },
   {
     "id": "produkt-naklejki",
-    "src": "images/katalog-fotografie/sticker.webp",
+    "src": "images/katalog-studio/produkt-naklejki.webp",
     "title": "Naklejki reklamowe",
     "category": "Print & Packaging",
-    "description": "Naklejka do zamknięcia pudełka lub oznaczenia opakowania.",
-    "photo": {
-      "credit": "sticker",
-      "ratio": 0.562857,
-      "x": 31,
-      "y": 55,
-      "width": 7,
-      "angle": -16
-    }
+    "description": "Rolka okrągłych naklejek do znakowania opakowań."
   },
   {
     "id": "produkt-etykiety",
-    "src": "images/katalog-fotografie/tag.webp",
+    "src": "images/katalog-studio/produkt-etykiety.webp",
     "title": "Etykiety produktowe",
     "category": "Print & Packaging",
-    "description": "Papierowa zawieszka do oznaczania produktu lub upominku.",
-    "photo": {
-      "credit": "tag",
-      "ratio": 0.666429,
-      "x": 62,
-      "y": 71,
-      "width": 6,
-      "angle": 12
-    }
+    "description": "Zawieszki produktowe ze sznurkiem do mocowania."
   },
   {
     "id": "produkt-kalendarze-druk",
-    "src": "images/katalog-fotografie/calendar.webp",
+    "src": "images/katalog-studio/produkt-kalendarze-druk.webp",
     "title": "Kalendarze i notesy firmowe",
     "category": "Print & Packaging",
-    "description": "Kalendarz biurkowy jako przykład druku firmowego.",
-    "photo": {
-      "credit": "calendar",
-      "ratio": 0.666429,
-      "x": 49,
-      "y": 86,
-      "width": 11,
-      "angle": 0
-    }
+    "description": "Kalendarz na drewnianej podstawce i notes."
   },
   {
     "id": "produkt-notesy-druk",
-    "src": "images/znak-copper/katalog-01-srednie.webp",
+    "src": "images/katalog-studio/produkt-notesy-druk.webp",
     "title": "Notesy firmowe",
     "category": "Print & Packaging",
-    "description": "Notes z oznaczeniem na okładce."
+    "description": "Dwa notesy spiralne z oznaczeniem na okładce."
   },
   {
     "id": "produkt-6-1",
@@ -451,14 +355,14 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-6-2",
-    "src": "images/znak-copper/katalog-07-srednie.webp",
+    "src": "images/katalog-studio/produkt-6-2.webp",
     "title": "Kamizelki ostrzegawcze",
     "category": "BHP",
-    "description": "Przykładowa personalizacja: kamizelki ostrzegawcze z logo GARNAT GROUP.",
+    "description": "Kamizelka ostrzegawcza z odblaskowymi pasami i znakiem firmy.",
     "variants": {
-      "medium": "images/znak-copper/katalog-07-srednie.webp",
-      "small": "images/znak-copper/katalog-07-male.webp",
-      "large": "images/znak-copper/katalog-07-duze.webp"
+      "medium": "images/katalog-studio/produkt-6-2.webp",
+      "small": "images/katalog-studio/produkt-6-2-small.webp",
+      "large": "images/katalog-studio/produkt-6-2-large.webp"
     }
   },
   {
@@ -499,14 +403,14 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-kurtki-kamizelki-robocze",
-    "src": "images/znak-copper/produkt-odziez-robocza-srednie.webp",
+    "src": "images/katalog-studio/produkt-kurtki-kamizelki-robocze.webp",
     "title": "Kurtki i kamizelki robocze",
     "category": "BHP",
-    "description": "Przykładowa kurtka robocza z oznaczeniem na piersi.",
+    "description": "Kurtka robocza obok pikowanej kamizelki.",
     "variants": {
-      "medium": "images/znak-copper/produkt-odziez-robocza-srednie.webp",
-      "small": "images/znak-copper/produkt-odziez-robocza-male.webp",
-      "large": "images/znak-copper/produkt-odziez-robocza-duze.webp"
+      "medium": "images/katalog-studio/produkt-kurtki-kamizelki-robocze.webp",
+      "small": "images/katalog-studio/produkt-kurtki-kamizelki-robocze-small.webp",
+      "large": "images/katalog-studio/produkt-kurtki-kamizelki-robocze-large.webp"
     }
   },
   {
@@ -526,48 +430,24 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-okulary-ochronne",
-    "src": "images/katalog-fotografie/goggles.webp",
+    "src": "images/katalog-studio/produkt-okulary-ochronne.webp",
     "title": "Okulary i gogle ochronne",
     "category": "BHP",
-    "description": "Przykładowe gogle z przezroczystą osłoną i paskiem.",
-    "photo": {
-      "credit": "goggles",
-      "ratio": 0.503571,
-      "x": 45,
-      "y": 61,
-      "width": 9,
-      "angle": -11
-    }
+    "description": "Gogle ochronne z przezroczystą szybką i regulowanym paskiem."
   },
   {
     "id": "produkt-oslony-ochronne",
-    "src": "images/katalog-fotografie/shield.webp",
+    "src": "images/katalog-studio/produkt-oslony-ochronne.webp",
     "title": "Osłony twarzy",
     "category": "BHP",
-    "description": "Przezroczysta osłona twarzy z oznaczeniem przy krawędzi.",
-    "photo": {
-      "credit": "shield",
-      "ratio": 0.749717,
-      "x": 28,
-      "y": 47,
-      "width": 6,
-      "angle": 8
-    }
+    "description": "Przyłbica z przezroczystą osłoną i opaską czołową."
   },
   {
     "id": "produkt-ochronniki-sluchu",
-    "src": "images/katalog-fotografie/hearing.webp",
+    "src": "images/katalog-studio/produkt-ochronniki-sluchu.webp",
     "title": "Akcesoria BHP — ochronniki słuchu",
     "category": "BHP",
-    "description": "Nauszniki ochronne z oznaczeniem na obudowie.",
-    "photo": {
-      "credit": "hearing",
-      "ratio": 1.333333,
-      "x": 46,
-      "y": 68,
-      "width": 8,
-      "angle": 41
-    }
+    "description": "Nauszniki ochronne ze znakiem na czaszy."
   },
   {
     "id": "produkt-7-1",
@@ -621,59 +501,35 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-catering-eventowy",
-    "src": "images/katalog-fotografie/catering.webp",
+    "src": "images/katalog-studio/produkt-catering-eventowy.webp",
     "title": "Catering",
     "category": "Events",
-    "description": "Przykładowy bufet z przekąskami i sałatką.",
-    "photo": {
-      "credit": "catering",
-      "ratio": 0.678571,
-      "x": 54,
-      "y": 97,
-      "width": 9,
-      "angle": -8
-    }
+    "description": "Kanapki koktajlowe podane z serwetką z nadrukiem."
   },
   {
     "id": "produkt-odziez-eventowa",
-    "src": "images/katalog-fotografie/eventtee.webp",
+    "src": "images/katalog-studio/produkt-odziez-eventowa.webp",
     "title": "Odzież eventowa",
     "category": "Events",
-    "description": "Koszulka z nadrukiem dla obsługi lub uczestników wydarzenia.",
-    "photo": {
-      "credit": "eventtee",
-      "ratio": 1.500536,
-      "x": 57,
-      "y": 63,
-      "width": 9,
-      "angle": 0
-    }
+    "description": "Koszulka polo dla obsługi wydarzeń z oznaczeniem na piersi."
   },
   {
     "id": "produkt-prezenty-dla-gosci",
-    "src": "images/katalog-fotografie/guest2.webp",
+    "src": "images/katalog-studio/produkt-prezenty-dla-gosci.webp",
     "title": "Prezenty i upominki dla gości",
     "category": "Events",
-    "description": "Torby z upominkami do wręczenia uczestnikom wydarzenia.",
-    "photo": {
-      "credit": "guest2",
-      "ratio": 1.500536,
-      "x": 66,
-      "y": 74,
-      "width": 8,
-      "angle": 0
-    }
+    "description": "Małe pudełka upominkowe przewiązane wstążką."
   },
   {
     "id": "produkt-tekstylia-reklamowe",
-    "src": "images/znak-copper/katalog-14-srednie.webp",
+    "src": "images/katalog-studio/produkt-tekstylia-reklamowe.webp",
     "title": "Tekstylia reklamowe",
     "category": "Events",
-    "description": "Ręcznik z haftem jako przykład znakowania tekstyliów.",
+    "description": "Fartuch z karczkiem i znakiem firmy.",
     "variants": {
-      "medium": "images/znak-copper/katalog-14-srednie.webp",
-      "small": "images/znak-copper/katalog-14-male.webp",
-      "large": "images/znak-copper/katalog-14-duze.webp"
+      "medium": "images/katalog-studio/produkt-tekstylia-reklamowe.webp",
+      "small": "images/katalog-studio/produkt-tekstylia-reklamowe-small.webp",
+      "large": "images/katalog-studio/produkt-tekstylia-reklamowe-large.webp"
     }
   },
   {
@@ -739,48 +595,24 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-opakowania-projekt",
-    "src": "images/katalog-fotografie/tag2.webp",
+    "src": "images/katalog-studio/produkt-opakowania-projekt.webp",
     "title": "Unikalne opakowania produktowe",
     "category": "Projekty indywidualne",
-    "description": "Pudełka kraft z oznaczeniem i zawieszką.",
-    "photo": {
-      "credit": "tag2",
-      "ratio": 1.500536,
-      "x": 38,
-      "y": 80,
-      "width": 9,
-      "angle": -12
-    }
+    "description": "Sześciokątne pudełko z dopasowaną wkładką."
   },
   {
     "id": "produkt-upominki-dedykowane",
-    "src": "images/katalog-fotografie/businessgift.webp",
+    "src": "images/katalog-studio/produkt-upominki-dedykowane.webp",
     "title": "Dedykowane zestawy upominkowe",
     "category": "Projekty indywidualne",
-    "description": "Przykładowa kompozycja zestawu z indywidualnie oznaczonym opakowaniem.",
-    "photo": {
-      "credit": "businessgift",
-      "ratio": 0.666429,
-      "x": 70,
-      "y": 73,
-      "width": 12,
-      "angle": -11
-    }
+    "description": "Zestaw kawowy z ceramiczną filiżanką i drewnianą miarką."
   },
   {
     "id": "produkt-zestawy-promocyjne",
-    "src": "images/katalog-fotografie/kit2.webp",
+    "src": "images/katalog-studio/produkt-zestawy-promocyjne.webp",
     "title": "Zestawy promocyjne szyte na miarę",
     "category": "Projekty indywidualne",
-    "description": "Przykład pakowania produktów do zestawu promocyjnego.",
-    "photo": {
-      "credit": "kit2",
-      "ratio": 1.497326,
-      "x": 50,
-      "y": 78,
-      "width": 8,
-      "angle": 10
-    }
+    "description": "Próbnik tkanin, ołówek i miarka w zestawie promocyjnym."
   },
   {
     "id": "produkt-realizacje-dla-firm",
@@ -839,33 +671,17 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-polar-firmowy",
-    "src": "images/katalog-fotografie/fleece.webp",
+    "src": "images/katalog-studio/produkt-polar-firmowy.webp",
     "title": "Polary firmowe",
     "category": "Odzież firmowa",
-    "description": "Polar zapinany na suwak z miejscem na znak na piersi.",
-    "photo": {
-      "credit": "fleece",
-      "ratio": 0.883165,
-      "x": 67,
-      "y": 40,
-      "width": 11,
-      "angle": 0
-    }
+    "description": "Polar firmowy zapinany na suwak, z oznaczeniem na piersi."
   },
   {
     "id": "produkt-softshell-firmowy",
-    "src": "images/katalog-fotografie/fleece2.webp",
+    "src": "images/katalog-studio/produkt-softshell-firmowy.webp",
     "title": "Softshelle firmowe",
     "category": "Odzież firmowa",
-    "description": "Kurtka z podwyższonym kołnierzem i dyskretnym znakowaniem.",
-    "photo": {
-      "credit": "fleece2",
-      "ratio": 1.500536,
-      "x": 75,
-      "y": 66,
-      "width": 10,
-      "angle": 8
-    }
+    "description": "Kurtka softshell z wysokim kołnierzem i oznaczeniem na piersi."
   },
   {
     "id": "produkt-kurtka-firmowa",
@@ -884,18 +700,10 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-odziez-sportowa-casual",
-    "src": "images/katalog-fotografie/sport.webp",
+    "src": "images/katalog-studio/produkt-odziez-sportowa-casual.webp",
     "title": "Odzież sportowa i casualowa",
     "category": "Odzież firmowa",
-    "description": "Przykładowe ubrania do ćwiczeń i codziennego użytku.",
-    "photo": {
-      "credit": "sport",
-      "ratio": 0.666429,
-      "x": 45,
-      "y": 48,
-      "width": 8,
-      "angle": 0
-    }
+    "description": "Bluza z krótkim suwakiem i spodnie dresowe."
   },
   {
     "id": "produkt-zegarek",
@@ -911,18 +719,10 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-kalendarze-gadzet",
-    "src": "images/katalog-fotografie/calendar.webp",
+    "src": "images/katalog-studio/produkt-kalendarze-gadzet.webp",
     "title": "Kalendarze firmowe",
     "category": "Gifty i gadżety",
-    "description": "Spiralny kalendarz biurkowy z miejscem na znak firmy.",
-    "photo": {
-      "credit": "calendar",
-      "ratio": 0.666429,
-      "x": 49,
-      "y": 86,
-      "width": 11,
-      "angle": 0
-    }
+    "description": "Stojący kalendarz biurkowy z oznaczeniem na podstawie."
   },
   {
     "id": "produkt-dlugopisy-reklamowe",
@@ -938,18 +738,10 @@ window.GARNAT_KATALOG = [
   },
   {
     "id": "produkt-torby-reklamowe",
-    "src": "images/katalog-fotografie/tote.webp",
+    "src": "images/katalog-studio/produkt-torby-reklamowe.webp",
     "title": "Torby reklamowe",
     "category": "Gifty i gadżety",
-    "description": "Bawełniana torba z nadrukiem firmowym.",
-    "photo": {
-      "credit": "tote",
-      "ratio": 1.500536,
-      "x": 51,
-      "y": 61,
-      "width": 11,
-      "angle": 0
-    }
+    "description": "Bawełniana torba na zakupy z kontrastowymi uchwytami i nadrukiem."
   },
   {
     "id": "produkt-bidony-reklamowe",
