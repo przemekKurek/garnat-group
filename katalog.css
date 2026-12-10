@@ -174,19 +174,35 @@
   text-decoration: underline;
   text-underline-offset: .2em;
 }
-.guide-contents .guide-rows {
-  columns: 2;
-  column-gap: clamp(14px, 1.6vw, 26px);
+.guide-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.guide-expand {
+  border: 0;
+  background: transparent;
+  color: #79472e;
+  padding: 6px 0;
+  font: 600 12px/1.35 Manrope, Arial, sans-serif;
+  text-decoration: underline;
+  text-underline-offset: .22em;
 }
-.guide-contents .guide-row {
-  break-inside: avoid;
-  padding: 5px 0;
-  font: 500 clamp(12px, 1.45dvh, 15px)/1.35 Manrope, Arial, sans-serif;
+.offer-index {
+  color: #2f251e;
+  font: 400 14px/1.5 Manrope, Arial, sans-serif;
+  overflow-wrap: anywhere;
 }
-.guide-contents .guide-row-label {
-  display: block;
-  font: inherit;
-}
+.offer-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.offer-products { list-style: none; padding: 0; margin: 0; }
+.offer-index details { margin: 0; border-top: 1px solid #d6c9ba; }
+.offer-index summary { padding: 6px 2px; cursor: pointer; font-weight: 500; }
+.offer-index summary::marker { color: #8d5a40; font-size: .75em; }
+.offer-index summary:hover, .offer-index details[open] > summary { color: #79472e; }
+.offer-index p, .offer-index dd, .offer-index blockquote { margin: 0 0 10px 0; }
+.offer-index dt { font-weight: 650; margin: 12px 0 2px; }
+.offer-index .offer-area { color: #79513b; font-size: 11px; margin: 2px 0 4px; }
+.offer-index .offer-note { padding: 0 9px; background: #f0e9df; }
+.offer-note > summary { font-weight: 650; }
+.offer-index .offer-note[open] { padding-bottom: 4px; }
+.offer-index .offer-note dl { margin: 4px 0 10px; }
+.offer-index h4 { margin: 15px 0 5px; font-size: 14px; }
 .guide-row-text {
   margin: 4px 0 0;
   color: #524a43;
@@ -219,8 +235,7 @@
 .catalog-dialog.is-mobile .guide-contents:not([hidden]) {
   grid-template-rows: auto minmax(0, 1fr);
 }
-.is-mobile .guide-contents .guide-row { font-size: 13px; }
 .catalog-dialog.is-mobile.is-compact .guide-page:not([hidden]) { gap: 3px; }
-@media (max-width: 480px) {
-  .guide-contents .guide-rows { columns: 1; }
+@media (max-width: 560px) {
+  .offer-columns { grid-template-columns: minmax(0, 1fr); gap: 0; }
 }

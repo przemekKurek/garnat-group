@@ -72,22 +72,49 @@ function folioFor(page,credit){
  folio.append(credit||el('span','',copy.folio),el('span','',String(page+1).padStart(2,'0')+' / '+String(totalPages).padStart(2,'0')));
  return folio;
 }
+function contentsHeading(title,body){
+ var heading=el('div','guide-heading');
+ var toggle=el('button','guide-expand');
+ var sections=Array.from(body.querySelectorAll('details'));
+ var english=document.documentElement.lang==='en';
+ toggle.type='button';
+ toggle.setAttribute('aria-controls',body.id);
+ function sync(){
+  var open=sections.every(function(section){return section.open;});
+  toggle.setAttribute('aria-expanded',String(open));
+  toggle.textContent=open?(english?'Collapse all':'Zwiń wszystko'):(english?'Expand all':'Rozwiń wszystko');
+ }
+ toggle.addEventListener('click',function(){
+  var open=sections.some(function(section){return !section.open;});
+  sections.forEach(function(section){section.open=open;});
+  sync();
+ });
+ body.addEventListener('toggle',sync,true);
+ sync();
+ heading.append(el('h3','',title),toggle);
+ return heading;
+}
 function addGuidePage(record,page){
  var isContents=record.kind==='contents';
  var article=articleFor(page,record.title,'leaflet-page guide-page guide-'+record.kind);
- if(!isContents)article.appendChild(el('div','eyebrow',record.kicker));
- article.appendChild(el('h3','',record.title));
- var body=el('div','guide-body'),rows=el('ul','guide-rows');
- record.rows.forEach(function(row){
-  var li=el('li','guide-row');
-  li.appendChild(el('span','guide-row-label',row.label));
-  if(!isContents)li.appendChild(el('p','guide-row-text',row.text));
-  rows.appendChild(li);
- });
+ var body=el('div','guide-body');
+ if(isContents){
+  body.id='offer-index-'+page;
+  body.innerHTML=window.GarnatGuide.contentsHtml(record);
+  article.appendChild(contentsHeading(record.title,body));
+ }else{
+  article.append(el('div','eyebrow',record.kicker),el('h3','',record.title));
+  var rows=el('ul','guide-rows');
+  record.rows.forEach(function(row){
+   var li=el('li','guide-row');
+   li.append(el('span','guide-row-label',row.label),el('p','guide-row-text',row.text));
+   rows.appendChild(li);
+  });
+  body.appendChild(rows);
+ }
  body.setAttribute('role','region');
  body.setAttribute('aria-label',record.title);
  body.tabIndex=0;
- body.appendChild(rows);
  article.appendChild(body);
  if(!isContents){
   var jump=el('button','guide-jump',copy.contents);
