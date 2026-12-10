@@ -2,7 +2,7 @@ GARNAT GROUP – NOWOCZESNE STUDIO / STRONA Z KATALOGIEM
 
 PIERWSZA PUBLIKACJA
 1. Rozpakuj archiwum.
-2. Wgraj index.html, styles.css, katalog.css, site.js, katalog.js, katalog-dane.js, katalog-bez-js.html oraz foldery images i fonts bezpośrednio do repozytorium GitHub lub na hosting.
+2. Wgraj obie wersje strony głównej i katalogu bez JavaScriptu, styles.css, katalog.css, site.js, katalog.js, catalog-guide.js, katalog-dane.js, catalog-data-en.js, catalog-photo-credits.html oraz foldery images i fonts bezpośrednio do repozytorium GitHub lub na hosting.
 3. Zachowaj nazwy i strukturę folderów. Nie wgrywaj samego HTML.
 4. Plik edytor-katalogu.html możesz zachować na komputerze; nie jest potrzebny do działania publicznej strony.
 

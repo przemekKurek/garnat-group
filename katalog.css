@@ -120,3 +120,107 @@
   text-decoration: underline;
   text-transform: none;
 }
+
+/* Give the lists room to wrap while keeping the reader controls visible. */
+.catalog-dialog:not(.is-mobile) .leaflet-stage:not(.is-zoomed):has(.guide-page:not([hidden])) {
+  padding: 8px clamp(14px, 2vw, 36px);
+}
+.catalog-dialog:not(.is-mobile) .leaflet-stage:not(.is-zoomed) .leaflet-book:has(.guide-page:not([hidden])) {
+  width: min(100%, 74rem);
+  height: min(100%, 760px);
+}
+.catalog-dialog:not(.is-mobile) .leaflet-stage:not(.is-zoomed) .guide-page {
+  flex: 1 1 0;
+  aspect-ratio: auto;
+}
+.guide-page {
+  background: #faf6f0;
+  min-width: 0;
+}
+.catalog-dialog .cover-techniques {
+  align-self: flex-start;
+  color: #e6b492;
+  font-size: 13px;
+  padding: 5px 0;
+  text-decoration: underline;
+  text-underline-offset: .22em;
+}
+.guide-page h3 {
+  letter-spacing: -.035em;
+  margin: 8px 0 16px;
+}
+.guide-body {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #b8a18e transparent;
+}
+.guide-rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.guide-row {
+  border-top: 1px solid #d6c9ba;
+  padding: 9px 3px 11px 0;
+}
+.guide-row > .guide-row-label {
+  font: 650 clamp(14px, 1.65dvh, 17px)/1.28 Manrope, Arial, sans-serif;
+  color: #2f251e;
+}
+.guide-jump:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.guide-contents .guide-rows {
+  columns: 2;
+  column-gap: clamp(14px, 1.6vw, 26px);
+}
+.guide-contents .guide-row {
+  break-inside: avoid;
+  padding: 5px 0;
+  font: 500 clamp(12px, 1.45dvh, 15px)/1.35 Manrope, Arial, sans-serif;
+}
+.guide-contents .guide-row-label {
+  display: block;
+  font: inherit;
+}
+.guide-row-text {
+  margin: 4px 0 0;
+  color: #524a43;
+  font: 400 clamp(12px, 1.49dvh, 14px)/1.45 Manrope, Arial, sans-serif;
+}
+.guide-jump {
+  align-self: flex-start;
+  justify-self: start;
+  margin: 7px 0;
+  border: 0;
+  background: transparent;
+  padding: 5px 0;
+  color: #79472e;
+  font: 650 12px/1.35 Manrope, Arial, sans-serif;
+  text-align: left;
+}
+.guide-page :focus-visible {
+  outline: 2px solid #92562e;
+  outline-offset: -2px;
+}
+.catalog-dialog.is-mobile .leaflet-stage:not(.is-zoomed) .leaflet-book:has(.guide-page:not([hidden])) {
+  width: min(100%, 36rem) !important;
+  height: 100% !important;
+}
+.catalog-dialog.is-mobile .guide-page:not([hidden]) {
+  grid-template-rows: auto auto minmax(0, 1fr) auto auto;
+}
+.is-mobile .guide-row-text { font-size: 13px; }
+.is-mobile .guide-jump { margin: 0; }
+.catalog-dialog.is-mobile .guide-contents:not([hidden]) {
+  grid-template-rows: auto minmax(0, 1fr);
+}
+.is-mobile .guide-contents .guide-row { font-size: 13px; }
+.catalog-dialog.is-mobile.is-compact .guide-page:not([hidden]) { gap: 3px; }
+@media (max-width: 480px) {
+  .guide-contents .guide-rows { columns: 1; }
+}
