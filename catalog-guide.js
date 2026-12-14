@@ -151,28 +151,6 @@
           }
         ]
       },
-      "presentation": {
-        "label": "Proponowany sposób prezentacji oferty na stronie",
-        "rows": [
-          {
-            "label": "Strona główna",
-            "text": "osiem boxów z nazwami działów i krótką listą najważniejszych produktów."
-          },
-          {
-            "label": "Podstrony działów",
-            "text": "szczegółowe kategorie produktów, warianty i możliwości personalizacji."
-          },
-          {
-            "label": "Galeria realizacji",
-            "text": "zdjęcia gotowych produktów i przykładowych projektów."
-          },
-          {
-            "label": "Zapytanie o wycenę",
-            "text": "formularz obejmujący produkt, nakład, znakowanie i oczekiwany termin."
-          }
-        ],
-        "quote": "„Od pomysłu i projektu, przez dobór produktów i personalizację, aż po gotowy produkt — kompleksowa obsługa w jednym miejscu.”"
-      },
       methods: [
         {
           title: 'Znakowanie produktów',
@@ -343,28 +321,6 @@
           }
         ]
       },
-      "presentation": {
-        "label": "Suggested ways to present the offer on the website",
-        "rows": [
-          {
-            "label": "Home page",
-            "text": "Eight cards with department names and a short list of key products."
-          },
-          {
-            "label": "Department pages",
-            "text": "Detailed product categories, variants and customization options."
-          },
-          {
-            "label": "Project gallery",
-            "text": "Photos of finished products and examples of completed work."
-          },
-          {
-            "label": "Quote request",
-            "text": "A form covering the product, order size, branding and expected delivery date."
-          }
-        ],
-        "quote": "“From the idea and design through product selection and customization to the finished product, with the entire service in one place.”"
-      },
       methods: [
         {
           title: 'Product branding',
@@ -401,7 +357,7 @@
       paragraphs: [guide.areasSubheading],
       rows: guide.areas.map(({label, text}) => ({label, text}))
     };
-    const sections = [[customization], [guide.personalization, guide.presentation]];
+    const sections = [[customization], [guide.personalization]];
     const contents = [products.slice(0, middle), products.slice(middle)].map((rows, i) => ({
       kind: 'contents', title: guide.contents, productsLabel: guide.productsLabel, rows, sections: sections[i]
     }));
@@ -418,9 +374,8 @@
       const definitions = (section.rows || []).map(row =>
         '<dt>' + escape(row.label) + '</dt><dd>' + escape(row.text) + '</dd>'
       ).join('');
-      const quote = section.quote ? '<blockquote>' + escape(section.quote) + '</blockquote>' : '';
       return '<details class="offer-note"><summary>' + escape(section.label) + '</summary>' +
-        paragraphs + (definitions ? '<dl>' + definitions + '</dl>' : '') + quote + '</details>';
+        paragraphs + (definitions ? '<dl>' + definitions + '</dl>' : '') + '</details>';
     }
     function column(rows) {
       return '<ul class="offer-products">' + rows.map(row =>
