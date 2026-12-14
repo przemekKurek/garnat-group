@@ -197,7 +197,6 @@
 .offer-index summary:hover, .offer-index details[open] > summary { color: #79472e; }
 .offer-index p, .offer-index dd, .offer-index blockquote { margin: 0 0 10px 0; }
 .offer-index dt { font-weight: 650; margin: 12px 0 2px; }
-.offer-index .offer-area { color: #79513b; font-size: 11px; margin: 2px 0 4px; }
 .offer-index .offer-note { padding: 0 9px; background: #f0e9df; }
 .offer-note > summary { font-weight: 650; }
 .offer-index .offer-note[open] { padding-bottom: 4px; }

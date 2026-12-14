@@ -349,7 +349,7 @@
     const guide = guides[locale];
     const compare = new Intl.Collator(locale).compare;
     const products = guide.areas.flatMap(area =>
-      Object.entries(area.products).map(([label, text]) => ({label, text, area: area.label}))
+      Object.entries(area.products).map(([label, text]) => ({label, text}))
     ).sort((a, b) => compare(a.label, b.label));
     const middle = Math.ceil(products.length / 2);
     const customization = {
@@ -380,7 +380,7 @@
     function column(rows) {
       return '<ul class="offer-products">' + rows.map(row =>
         '<li><details><summary>' + escape(row.label) + '</summary>' +
-        '<p class="offer-area">' + escape(row.area) + '</p><p>' + escape(row.text) + '</p></details></li>'
+        '<p>' + escape(row.text) + '</p></details></li>'
       ).join('') + '</ul>';
     }
     const split = Math.ceil(page.rows.length / 2);
