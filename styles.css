@@ -183,7 +183,6 @@ html[lang="pl"] .site-brand-caption { display: none; }
 .product-catalog {
   display: grid;
   justify-items: start;
-  gap: 8px;
   width: min(100%, 375px);
   margin-top: 24px;
   padding-top: 20px;
@@ -198,12 +197,4 @@ html[lang="pl"] .site-brand-caption { display: none; }
 .product-catalog-arrow {
   font-size: 18px;
   line-height: 1;
-}
-.product-catalog-url {
-  max-width: 100%;
-  color: #dec1ad;
-  font-size: 12px;
-  overflow-wrap: anywhere;
-  text-decoration: underline;
-  text-underline-offset: .2em;
 }
