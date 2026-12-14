@@ -168,3 +168,42 @@ html[lang="pl"] .site-brand-caption { display: none; }
   }
   .site-brand-caption { font-size: 8px; letter-spacing: .08em; }
 }
+
+.desktop-menu {
+  gap: clamp(16px, 1.8vw, 28px);
+}
+.desktop-menu a {
+  white-space: nowrap;
+}
+.mobile-panel {
+  max-height: calc(100dvh - 88px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.product-catalog {
+  display: grid;
+  justify-items: start;
+  gap: 8px;
+  width: min(100%, 375px);
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #ffffff36;
+}
+.catalog-section .product-catalog-button {
+  margin-top: 0;
+  background: transparent;
+  color: var(--cream);
+  border-color: #ffffff70;
+}
+.product-catalog-arrow {
+  font-size: 18px;
+  line-height: 1;
+}
+.product-catalog-url {
+  max-width: 100%;
+  color: #dec1ad;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
