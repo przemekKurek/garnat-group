@@ -6,13 +6,6 @@
       contents: 'Spis treści',
       techniques: 'Techniki produkcji',
       "productsLabel": "Produkty i warianty",
-      "intro": {
-        "label": "Katalog oferty produktowej i możliwości personalizacji",
-        "paragraphs": [
-          "Kompleksowe rozwiązania dla firm, szkół, instytucji i organizatorów wydarzeń — od produktów reklamowych i odzieży, przez druk i opakowania, po zestawy prezentowe oraz projekty realizowane na indywidualne zamówienie.",
-          "Zakres personalizacji zależy od wybranego produktu, materiału, techniki znakowania, nakładu i wymagań realizacyjnych. Poniższe zestawienie przedstawia przykładowe możliwości."
-        ]
-      },
       "areasLabel": "Możliwości personalizacji",
       "areasSubheading": "8 obszarów oferty",
       "areas": [
@@ -205,13 +198,6 @@
       contents: 'Contents',
       techniques: 'Production techniques',
       "productsLabel": "Products and variants",
-      "intro": {
-        "label": "Product range and customization options",
-        "paragraphs": [
-          "GARNAT GROUP offers solutions for companies, schools, institutions and event organizers, from promotional products and apparel to print, packaging, gift sets and made-to-order projects.",
-          "Customization options depend on the product, material, branding technique, order size and production requirements. The following are examples of what is possible."
-        ]
-      },
       "areasLabel": "Customization options",
       "areasSubheading": "Eight areas of the offer",
       "areas": [
@@ -415,7 +401,7 @@
       paragraphs: [guide.areasSubheading],
       rows: guide.areas.map(({label, text}) => ({label, text}))
     };
-    const sections = [[guide.intro, customization], [guide.personalization, guide.presentation]];
+    const sections = [[customization], [guide.personalization, guide.presentation]];
     const contents = [products.slice(0, middle), products.slice(middle)].map((rows, i) => ({
       kind: 'contents', title: guide.contents, productsLabel: guide.productsLabel, rows, sections: sections[i]
     }));
