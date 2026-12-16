@@ -198,3 +198,60 @@ html[lang="pl"] .site-brand-caption { display: none; }
   font-size: 18px;
   line-height: 1;
 }
+
+.approach-services,
+.process-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.approach-services {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  border: 1px solid var(--line);
+  background: var(--line);
+}
+.approach-services li {
+  padding: clamp(16px, 2vw, 26px);
+  background: var(--paper);
+  font-size: 14px;
+}
+.approach-services strong {
+  color: #854925;
+  font-weight: 800;
+}
+.process-caption {
+  margin: 42px 0 16px;
+  font-size: 18px;
+  font-weight: 700;
+}
+.process-step p {
+  font-size: 15px;
+}
+.studio-note {
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  margin-top: 40px;
+}
+.studio-note .studio-summary {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.6;
+  letter-spacing: normal;
+}
+@media (max-width: 800px) {
+  .approach-services,
+  .studio-note {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .process-caption {
+    margin-top: 30px;
+  }
+  .process-step {
+    align-items: center;
+  }
+  .process-no {
+    grid-row: auto;
+  }
+}
